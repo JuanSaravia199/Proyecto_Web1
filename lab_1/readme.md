@@ -25,3 +25,9 @@ En este laboratorio se transformó la landing page para que sea completamente re
 - Se utilizó **CSS Grid** (`grid-template-areas`) para el layout principal.
 - Se definieron breakpoints para Tablet (`768px`) y Escritorio (`1024px`).
 - Se integró el framework **Bootstrap 5** exclusivamente en la sección de Contacto para estilizar el formulario de manera rápida y eficiente, sin afectar el Grid general.
+
+
+## Arquitectura y Consumo de API (Laboratorio 5)
+* **Mapa de componentes:** `App` (Inicio) -> Renderiza lista de artículos y componentes de Pokémon.
+* **API utilizada:** JSONPlaceholder y PokéAPI.
+* **Manejo de peticiones:** Se implementaron los estados `cargando`, `error` y `datos` mediante `useState` y `useEffect`.
